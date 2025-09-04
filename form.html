@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>application form</title>
+</head>
+<body>
+    <h1>Custom Application Form*</h1>
+    <p>This is a simple form created in plain HTML & CSS.</p>
+
+    <form action="submit">
+   <div>
+     <label for="full name">full name*</label>
+     <input id="name" name="name" type="text" placeholder="uzair khan">
+   </div>
+
+   <div>
+    <label for="father name">father name*</label>
+    <input id="father" name="father" type="text" placeholder="nasir khan">
+   </div>
+
+   <div>
+    <label for="NIC">National ID Number*</label>
+    <input id="NIC" name="NIC" type="number" placeholder="xxxxx-xxxxxxx-x">
+   </div>
+
+   <div>
+    <label for="email">email Address*</label>
+    <input id="email" name="email" type="email" placeholder="exampleyour@gmail.com">
+   </div>
+
+   <div>
+    <label for="phone">phone number*</label>
+    <input id="phone" name="phone" type="number" placeholder="3112885503">
+   </div>
+
+   <div>
+    <label for="city">city*</label>
+    <input id="city" name="city" type="text" placeholder="enter your city">
+   </div>
+
+   <div>
+      <label for="role">Position Applied For* </label>
+      <select id="role" name="role" required>
+        <option value="" selected disabled>-- Select Position --</option>
+        <option value="designer">Web Designer</option>
+        <option value="developer">Web Developer</option>
+        <option value="writer">Content Writer</option>
+        <option value="marketing">Marketing Specialist</option>
+      </select>
+    </div>
+
+   <div>
+    <label for="level">Skill Level*</label>
+      <select id="level" name="level">
+        <option value="" selected disabled>-- Choose Level --</option>
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+   </div>
+   <div>
+    <label for="portfolio">portfolio / website (optional) *</label>
+    <input type="portfolio" name="portfolio" id="url" placeholder="https://yourportfolio.com"> 
+   </div>
+
+   <div>
+    <label for="intro">Short Introduction*</label>
+    <textarea name="intro" id="intro" rows="4" placeholder="Write 1-2 sentences about yourself..."></textarea>
+   </div>
+
+  <div>
+      <label for="photo">Upload Profile Photo (optional)*</label>
+      <input id="photo" name="photo" type="file" accept="image/*">
+    </div>
+
+    <div class="checkbox-group">
+      <input id="newsletter" name="newsletter" type="checkbox">
+      <label for="newsletter">Subscribe to future updates*</label>
+    </div>
+
+    <div class="checkbox-group">
+      <input id="confirm" name="confirm" type="checkbox" required>
+      <label for="confirm">I confirm that the information provided is correct *</label>
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Submit*</button>
+      <button type="reset">Clear Form</button>
+      <button type="button">Preview</button>
+    </div>
+    </form>
+</body>
+</html>
